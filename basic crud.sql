@@ -1,0 +1,6 @@
+CREATE DATABASE crud_2406c2;
+USE crud_2406c2;
+CREATE TABLE UserData(Id INT PRIMARY KEY IDENTITY(1,1), UserName VARCHAR(100), UserEmail VARCHAR(100) UNIQUE, UserPass VARCHAR(100) );
+SELECT * FROM UserData;
+
+INSERT INTO UserData VALUES('Urooj Rehman', 'urooj@gmail.com', 'urooj123');

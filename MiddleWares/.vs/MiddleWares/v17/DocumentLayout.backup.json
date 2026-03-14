@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\urooj\\Desktop\\ACCP\\HDSE-I(ACCP PRIME 2.0)\\ASP.NET Lectures\\ASP.NET Lectures (2406C2)\\MiddleWares\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{028BFE00-8A5A-4C33-A208-B6CA3B83DD29}|MiddleWares\\MiddleWares.csproj|c:\\users\\urooj\\desktop\\accp\\hdse-i(accp prime 2.0)\\asp.net lectures\\asp.net lectures (2406c2)\\middlewares\\middlewares\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{028BFE00-8A5A-4C33-A208-B6CA3B83DD29}|MiddleWares\\MiddleWares.csproj|solutionrelative:middlewares\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\urooj\\Desktop\\ACCP\\HDSE-I(ACCP PRIME 2.0)\\ASP.NET Lectures\\ASP.NET Lectures (2406C2)\\MiddleWares\\MiddleWares\\Program.cs",
+              "RelativeDocumentMoniker": "MiddleWares\\Program.cs",
+              "ToolTip": "C:\\Users\\urooj\\Desktop\\ACCP\\HDSE-I(ACCP PRIME 2.0)\\ASP.NET Lectures\\ASP.NET Lectures (2406C2)\\MiddleWares\\MiddleWares\\Program.cs*",
+              "RelativeToolTip": "MiddleWares\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T06:39:30.175Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

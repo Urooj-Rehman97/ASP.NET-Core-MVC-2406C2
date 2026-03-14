@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\MapGet_MapPost_MapPut_MapDelete.props" />
+</Project>

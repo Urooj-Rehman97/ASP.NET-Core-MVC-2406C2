@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "VePVfStug68vhUQ9UuHHd/yaTQ8a8zK7+uM0RVVmD78=",
+  "Source": "MapGet_MapPost_MapPut_MapDelete",
+  "BasePath": "_content/MapGet_MapPost_MapPut_MapDelete",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

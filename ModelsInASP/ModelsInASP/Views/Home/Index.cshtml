@@ -1,0 +1,32 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+    // var Students = ViewBag.std;
+    var Students = ViewData["std"] as List<Student>;
+}
+
+<div class="text-center">
+    <h1 class="display-4">Student Details</h1>
+    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+
+    <div class="container">
+    <div class="row m-5">
+        <div class="col-6 offset-3">
+            <table class="table table-bordered">
+                <tr>
+                    <th>Student Id</th>
+                    <th>Student Name</th>
+                    <th>Student Email</th>
+                </tr>
+                    @foreach (var s in Students)
+                    {
+                        <tr>
+                            <td>@s.Id</td>
+                            <td>@s.Name</td>
+                            <td>@s.Email</td>
+                        </tr>
+                    }
+                </table>
+        </div>
+    </div>
+    </div>
+</div>

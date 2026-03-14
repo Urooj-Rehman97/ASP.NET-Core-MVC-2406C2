@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "MapGet_MapPost_MapPut_MapDelete/1.0.0": {
+        "runtime": {
+          "MapGet_MapPost_MapPut_MapDelete.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MapGet_MapPost_MapPut_MapDelete/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

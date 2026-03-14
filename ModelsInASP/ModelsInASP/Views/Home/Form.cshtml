@@ -1,0 +1,27 @@
+﻿@model ModelsInASP.Models.Users
+<div class="container m-5">
+    <div class="row m-5">
+        <h1 class="text-center">User Registration</h1>
+        <div class="col-6 offset-3 m-5">
+            <form method="post" asp-action="Form">
+                @* <div asp-validation-summary="All" class="text-danger"></div> *@
+
+                <input type="text" asp-for="Name" placeholder="UserName" class="form-control" />
+                <span asp-validation-for="Name" class="text-danger"></span><br /><br />
+                <input type="email" asp-for="Email" placeholder="UserEmail" class="form-control" />
+                <span asp-validation-for="Email" class="text-danger"></span><br /><br />
+              
+                <input type="password" asp-for="Password" placeholder="UserPassword" class="form-control" />
+                <span asp-validation-for="Password" class="text-danger"></span><br /><br />
+
+                <input type="submit" value="Submit" class="btn btn-info" />
+            </form>
+        </div>
+    </div>
+</div>
+
+       @section Scripts {
+        @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+         }
+        }

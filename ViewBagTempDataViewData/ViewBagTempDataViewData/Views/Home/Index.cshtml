@@ -1,0 +1,43 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    @* <h1>Welcome @ViewData["name"]</h1> *@
+    <h1>Welcome @ViewBag.name</h1>
+    <h2>@TempData["sub"] Lecture</h2>
+<div class="container">
+    <div class="row justify-content-evenly">
+        <div class="col-3">
+                <h3>Courses</h3>
+                <ul class="text-start">
+                    @foreach (var item in (string[])ViewData["courses"])
+                    {
+                        <li>@item</li>
+                    }
+                </ul>
+        </div>
+
+            <div class="col-3">
+                <h3>Upcoming Courses</h3>
+                <ul class="text-start">
+                    @foreach (var item in (List<String>)ViewData["upcoming"])
+                    {
+                        <li>@item</li>
+                    }
+                </ul>
+            </div>
+
+            <div class="col-3">
+                <h3>Past Courses</h3>
+                <ul class="text-start"> 
+                    @foreach(var item in ViewBag.pastCourses)
+                    {
+                        <li>@item</li>
+                    }
+                </ul>
+            </div>
+    </div>
+</div>
+    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+</div>

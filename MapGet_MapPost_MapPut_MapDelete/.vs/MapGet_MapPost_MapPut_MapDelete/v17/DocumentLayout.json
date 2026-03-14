@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\urooj\\Desktop\\ACCP\\HDSE-I(ACCP PRIME 2.0)\\ASP.NET Lectures\\ASP.NET Lectures (2406C2)\\MapGet_MapPost_MapPut_MapDelete\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DD9DB000-2D16-4B69-A729-75A73E0378A8}|MapGet_MapPost_MapPut_MapDelete\\MapGet_MapPost_MapPut_MapDelete.csproj|c:\\users\\urooj\\desktop\\accp\\hdse-i(accp prime 2.0)\\asp.net lectures\\asp.net lectures (2406c2)\\mapget_mappost_mapput_mapdelete\\mapget_mappost_mapput_mapdelete\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD9DB000-2D16-4B69-A729-75A73E0378A8}|MapGet_MapPost_MapPut_MapDelete\\MapGet_MapPost_MapPut_MapDelete.csproj|solutionrelative:mapget_mappost_mapput_mapdelete\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\urooj\\Desktop\\ACCP\\HDSE-I(ACCP PRIME 2.0)\\ASP.NET Lectures\\ASP.NET Lectures (2406C2)\\MapGet_MapPost_MapPut_MapDelete\\MapGet_MapPost_MapPut_MapDelete\\Program.cs",
+              "RelativeDocumentMoniker": "MapGet_MapPost_MapPut_MapDelete\\Program.cs",
+              "ToolTip": "C:\\Users\\urooj\\Desktop\\ACCP\\HDSE-I(ACCP PRIME 2.0)\\ASP.NET Lectures\\ASP.NET Lectures (2406C2)\\MapGet_MapPost_MapPut_MapDelete\\MapGet_MapPost_MapPut_MapDelete\\Program.cs",
+              "RelativeToolTip": "MapGet_MapPost_MapPut_MapDelete\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T06:57:42.742Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

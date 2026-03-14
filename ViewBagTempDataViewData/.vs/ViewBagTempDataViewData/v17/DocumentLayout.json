@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\urooj\\Desktop\\ACCP\\HDSE-I(ACCP PRIME 2.0)\\ASP.NET Lectures\\ASP.NET Lectures (2406C2)\\ViewBagTempDataViewData\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{244469BE-CD13-4054-8A95-B15497045B3C}|ViewBagTempDataViewData\\ViewBagTempDataViewData.csproj|c:\\users\\urooj\\desktop\\accp\\hdse-i(accp prime 2.0)\\asp.net lectures\\asp.net lectures (2406c2)\\viewbagtempdataviewdata\\viewbagtempdataviewdata\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{244469BE-CD13-4054-8A95-B15497045B3C}|ViewBagTempDataViewData\\ViewBagTempDataViewData.csproj|solutionrelative:viewbagtempdataviewdata\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244469BE-CD13-4054-8A95-B15497045B3C}|ViewBagTempDataViewData\\ViewBagTempDataViewData.csproj|c:\\users\\urooj\\desktop\\accp\\hdse-i(accp prime 2.0)\\asp.net lectures\\asp.net lectures (2406c2)\\viewbagtempdataviewdata\\viewbagtempdataviewdata\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{244469BE-CD13-4054-8A95-B15497045B3C}|ViewBagTempDataViewData\\ViewBagTempDataViewData.csproj|solutionrelative:viewbagtempdataviewdata\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244469BE-CD13-4054-8A95-B15497045B3C}|ViewBagTempDataViewData\\ViewBagTempDataViewData.csproj|c:\\users\\urooj\\desktop\\accp\\hdse-i(accp prime 2.0)\\asp.net lectures\\asp.net lectures (2406c2)\\viewbagtempdataviewdata\\viewbagtempdataviewdata\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{244469BE-CD13-4054-8A95-B15497045B3C}|ViewBagTempDataViewData\\ViewBagTempDataViewData.csproj|solutionrelative:viewbagtempdataviewdata\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244469BE-CD13-4054-8A95-B15497045B3C}|ViewBagTempDataViewData\\ViewBagTempDataViewData.csproj|c:\\users\\urooj\\desktop\\accp\\hdse-i(accp prime 2.0)\\asp.net lectures\\asp.net lectures (2406c2)\\viewbagtempdataviewdata\\viewbagtempdataviewdata\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{244469BE-CD13-4054-8A95-B15497045B3C}|ViewBagTempDataViewData\\ViewBagTempDataViewData.csproj|solutionrelative:viewbagtempdataviewdata\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244469BE-CD13-4054-8A95-B15497045B3C}|ViewBagTempDataViewData\\ViewBagTempDataViewData.csproj|c:\\users\\urooj\\desktop\\accp\\hdse-i(accp prime 2.0)\\asp.net lectures\\asp.net lectures (2406c2)\\viewbagtempdataviewdata\\viewbagtempdataviewdata\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{244469BE-CD13-4054-8A95-B15497045B3C}|ViewBagTempDataViewData\\ViewBagTempDataViewData.csproj|solutionrelative:viewbagtempdataviewdata\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\urooj\\Desktop\\ACCP\\HDSE-I(ACCP PRIME 2.0)\\ASP.NET Lectures\\ASP.NET Lectures (2406C2)\\ViewBagTempDataViewData\\ViewBagTempDataViewData\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ViewBagTempDataViewData\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\urooj\\Desktop\\ACCP\\HDSE-I(ACCP PRIME 2.0)\\ASP.NET Lectures\\ASP.NET Lectures (2406C2)\\ViewBagTempDataViewData\\ViewBagTempDataViewData\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ViewBagTempDataViewData\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T06:57:15.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "C:\\Users\\urooj\\Desktop\\ACCP\\HDSE-I(ACCP PRIME 2.0)\\ASP.NET Lectures\\ASP.NET Lectures (2406C2)\\ViewBagTempDataViewData\\ViewBagTempDataViewData\\Views\\Home\\About.cshtml",
+              "RelativeDocumentMoniker": "ViewBagTempDataViewData\\Views\\Home\\About.cshtml",
+              "ToolTip": "C:\\Users\\urooj\\Desktop\\ACCP\\HDSE-I(ACCP PRIME 2.0)\\ASP.NET Lectures\\ASP.NET Lectures (2406C2)\\ViewBagTempDataViewData\\ViewBagTempDataViewData\\Views\\Home\\About.cshtml",
+              "RelativeToolTip": "ViewBagTempDataViewData\\Views\\Home\\About.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T06:52:03.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\urooj\\Desktop\\ACCP\\HDSE-I(ACCP PRIME 2.0)\\ASP.NET Lectures\\ASP.NET Lectures (2406C2)\\ViewBagTempDataViewData\\ViewBagTempDataViewData\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "ViewBagTempDataViewData\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\urooj\\Desktop\\ACCP\\HDSE-I(ACCP PRIME 2.0)\\ASP.NET Lectures\\ASP.NET Lectures (2406C2)\\ViewBagTempDataViewData\\ViewBagTempDataViewData\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "ViewBagTempDataViewData\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-23T07:09:26.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\urooj\\Desktop\\ACCP\\HDSE-I(ACCP PRIME 2.0)\\ASP.NET Lectures\\ASP.NET Lectures (2406C2)\\ViewBagTempDataViewData\\ViewBagTempDataViewData\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ViewBagTempDataViewData\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\urooj\\Desktop\\ACCP\\HDSE-I(ACCP PRIME 2.0)\\ASP.NET Lectures\\ASP.NET Lectures (2406C2)\\ViewBagTempDataViewData\\ViewBagTempDataViewData\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ViewBagTempDataViewData\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-23T07:08:12.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\urooj\\Desktop\\ACCP\\HDSE-I(ACCP PRIME 2.0)\\ASP.NET Lectures\\ASP.NET Lectures (2406C2)\\ViewBagTempDataViewData\\ViewBagTempDataViewData\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ViewBagTempDataViewData\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\urooj\\Desktop\\ACCP\\HDSE-I(ACCP PRIME 2.0)\\ASP.NET Lectures\\ASP.NET Lectures (2406C2)\\ViewBagTempDataViewData\\ViewBagTempDataViewData\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ViewBagTempDataViewData\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T07:07:49.75Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
